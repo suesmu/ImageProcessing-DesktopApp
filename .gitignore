@@ -1,0 +1,10 @@
+# PyInstaller gereksiz klasörleri
+build/
+*.spec
+
+# Python gereksizleri
+__pycache__/
+*.pyc
+
+# PyCharm ayar dosyaları (gerekirse)
+.idea/
